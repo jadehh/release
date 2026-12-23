@@ -44,7 +44,7 @@ jobs:
       - name: Generate Linux Download Information
         run: |
           # 如果不存在使用则新建
-          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P cmake/extractChangelog.cmake
+          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P .cmake/extractChangelog.cmake
           cp output/Release/stitching-service ./
           file="stitching-service"
           md5sum "$file" > "$file".md5

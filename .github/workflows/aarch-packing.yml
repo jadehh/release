@@ -47,7 +47,7 @@ jobs:
       - name: Generate Linux Download Information
         run: |
           # 如果不存在使用则新建
-          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P cmake/extractChangelog.cmake
+          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P .cmake/extractChangelog.cmake
           # stitching-service-aarch64 信息
           cp output/Release/stitching-service-aarch64 ./
           file="stitching-service-aarch64"

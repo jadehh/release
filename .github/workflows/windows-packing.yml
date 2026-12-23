@@ -36,7 +36,7 @@ jobs:
 
       - name: Generate Windows Download Information
         run: |
-          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P cmake/extractChangelog.cmake
+          cmake -D OUTPUT_FILE=RELEASE_NOTES.md -P .cmake/extractChangelog.cmake
           $file_name = "stitching-service"
           cp output/Release/"$file_name.exe" ./
           # stitching-service 信息
